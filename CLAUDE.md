@@ -29,7 +29,7 @@ For large scoping work, invoke `ultra-work-scout` first. It is installed with th
 
 ## Git
 
-- Do not add `Co-Authored-By` or AI-attribution trailers to commits or public docs.
+- Commits include a `Co-Authored-By` trailer for a tool that did substantial work, for example `Claude <noreply@anthropic.com>` or `Codex <codex@openai.com>`.
 - Follow the GitHub agent attribution section in [AGENTS.md](AGENTS.md#github-agent-attribution) for issues, pull requests, comments, and reviews.
 - Use conventional commits.
 - Never bypass pre-push hooks (`--no-verify`) unless the user has explicitly accepted the risk.
